@@ -1,0 +1,69 @@
+
+body {
+    background-color: lightblue;
+}
+
+.mm {
+    width: 400px;
+    height: 600px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.mm h1 {
+    color: darkblue;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: lightcyan;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background-color: skyblue;
+}
+
+#turn {
+    color: blue;
+}
+
+#winner {
+    color: green;
+}
+
+button {
+    width: 120px;
+    height: 40px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}
